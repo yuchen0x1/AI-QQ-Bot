@@ -1,9 +1,9 @@
-FROM node:22-bookworm-slim AS agentmail
+FROM node:25-bookworm-slim AS agentmail
 RUN npm install -g --ignore-scripts @tencent-qqmail/agently-cli@1.0.18 \
     && mkdir /out \
     && cp "$(node -p 'require("/usr/local/lib/node_modules/@tencent-qqmail/agently-cli/scripts/run.js").getBinaryPath()')" /out/agently-cli
 
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
