@@ -10,9 +10,9 @@
 
 <!-- github-release:start -->
 
-**[v1.6.0](https://github.com/yuchen0x1/AI-QQ-Bot/releases/tag/v1.6.0)** · 2026-11-25
+**[v1.7.1](https://github.com/yuchen0x1/AI-QQ-Bot/releases/tag/v1.7.1)** · 2026-11-26
 
-本版本加固仓库与 AI 数据边界，完善任务恢复、备份恢复演练、消息工作台、模型编辑、插件持久化和旧版更新提醒，并修复 OAuth、Webhook、WebSocket、队列和跨账号授权边界问题。包含数据库迁移，升级前请备份数据、环境配置及自定义插件。
+修复 v1.7.0 在线升级失败（升级包混入运行数据）：接口目录迁移到 `backend/app/catalog/`，打包脚本增加与守护进程一致的运行数据黑名单预校验。无数据库迁移、无配置变更。
 
 [全部发行记录](https://github.com/yuchen0x1/AI-QQ-Bot/releases)
 
